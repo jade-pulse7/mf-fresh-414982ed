@@ -1,6 +1,10 @@
 import os
 
-TEXT = "Gus \u2014 nineteen customers owe you $6,300. I'll recover it for 15% of what actually lands, none upfront. You keep every late fee, and I'm starting with the one who's been 'about to pay' since March."
+TEXT = """To Gus, who runs a plumbing business with two vans. From Chase & Co., $1 per late invoice.
+Message: Gus - $6,300 owed by 19 people is not a money problem, it is a remembering problem. My assistant texts each of them a friendly reminder with your bank details on day 3 and day 10, every evening, until it is paid. You never chase. First month: $1 per invoice that lands.
+Gus, 60 out of 100 so far: You say $1 per invoice that lands. What counts as landed, and do I read each text before it goes?
+I answered: Landed = the money is in your account; you only pay $1 on invoices that actually get paid. And yes: every text comes to your phone first, one tap to approve or edit. You stay the voice, I only do the remembering.
+Gus, 80 out of 100, sold: Good. I read each text on my phone before it goes. Send me the first three and I'll see the words."""
 
 
 def write_line(out_dir, text):
